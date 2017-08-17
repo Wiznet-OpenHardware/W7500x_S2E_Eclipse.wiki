@@ -16,10 +16,12 @@ Proceed in the above order.
 
 # JAVA JRE
 Install JAVA JRE for Eclipse execution.
+
 You only need the JRE to run, but you can install the JDK because the JDK contains the JRE.
 
 ### Download & Install
 [Oracle JAVA JRE 8 Download](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
+
 Download file from the above URL and install it.
 
 ### Add environment variables
@@ -40,8 +42,10 @@ Next, add the name of the variable you added to the Path variable in the system 
 
 # GNU ARM ToolChain
 Required to compile ARM architecture.
+
 ### Downlaod & Install
 [GNU ARM ToolChain 5.4 2016q2 Download](https://launchpad.net/gcc-arm-embedded/5.0/5-2016-q2-update)
+
 Download the file from the above URL and install or unzip it.
 
 ### Add environment variables (Optional)
@@ -56,11 +60,14 @@ If you are wondering how to add Paths to your Eclipse project without adding the
 
 # Windows Build Tools
 Use make when compiling and building. 
+
 Therefore, you need to install related files. 
+
 These files are called Windows Build Tools.
 
 ### Downlaod & Install
 [Windows Build Tools v2.8 download](https://github.com/gnuarmeclipse/windows-build-tools/releases/tag/v2.8)
+
 Download the file from the above URL and install or unzip it.
 
 ### Copy files
@@ -69,8 +76,9 @@ Copy the files needed for build to the previously installed ARM ToolChain folder
 
 ![](http://postfiles5.naver.net/MjAxNzA0MTdfMTY4/MDAxNDkyNDAxNzY2NjMw.0BOgQnc0K5rcI_WhQb_h4_jNEaJlLY9OVg299wkGMw8g.iiHvYBoFGlNQdmuBG49z8_UzDB-OJU1mz4WhCV9kpcsg.PNG.opusk/Install_Windows_Build_Tools.png?type=w773)
 
-You can use it separately by specifying the Build tool Path, 
-I did not need to increase unnecessary paths, so I merged into one.
+You can use it separately by specifying the Build tool Path.
+
+But I don't want increase unnecessary paths, so I merged into one.
 
  - [more details](http://gnuarmeclipse.github.io/windows-build-tools/install/)
 ---
@@ -78,25 +86,34 @@ I did not need to increase unnecessary paths, so I merged into one.
 
 # Eclipse CDT
 There are various versions of Eclipse. 
+
 Due to embedded characteristic, I mainly develop C, so I install CDT.
 
 ### Downlaod & Install
 [Eclipse Neon CDT Download](http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/neon3rc3)
 Download the file from the above URL and install or unzip it.
 
+Run it and see if it works. 
+
+If JAVA is not installed, it can not be executed.
+
 ![](http://postfiles6.naver.net/MjAxNzA1MTVfNDkg/MDAxNDk0ODM5MDY4MjE4.nxs6I0fhVl0eEhdkyAaJciN3AD9C_a3825soEyNQnjgg.tAulwQfSujvm76JtE1pVyw6P5PwIaoOJJiIzf8aqAQ4g.PNG.opusk/Eclipse_Neon_starting_Logo.png?type=w773)
+
 ---
 <br>
 
 # GNU ARM Eclipse Plugin
 Eclipse requires a plugin to develop ARM.
+
 [GNU ARM Eclipse Plugin v3.3.1 Download link](https://github.com/gnuarmeclipse/plug-ins/releases/tag/v3.3.1-201702251311)(If you necessary v3.3.1)
 
 ### Downlaod & Install
 You can download the compressed file or use the repository as shown below.
 
 Click **[Help] - [Install New Software]** on the top menu of Eclipse.
+
 In the pop-up window, click **[Add ... ]** Button.
+
 Enter the following in the **[Add Repository]** popup window.
 - Name : GNU ARM Eclipse Plug-ins
 - Location : http://gnuarmeclipse.sourceforge.net/updates
@@ -110,6 +127,7 @@ Enter the following in the **[Add Repository]** popup window.
 ![](http://postfiles2.naver.net/MjAxNzA0MTdfMTYx/MDAxNDkyNDAyMTc1NzQ4.3EyMLHrjEp_r0th4jqOnYffDgSLu5-BnYwXaBw0LhYQg.M_X8voOZXjos8t2Gvksc_618bG5Y9hEmBDlk_ys0Qbkg.PNG.opusk/Install_GNU_ARM_Eclipse_Plugins.png?type=w773) 
 
 When you install it, the warning "unsigned content" appears in the middle of the installation. 
+
 If so, press the **[OK]** button to proceed with the installation.
 
  - [more details](http://gnuarmeclipse.github.io/plugins/install/)
@@ -118,4 +136,5 @@ If so, press the **[OK]** button to proceed with the installation.
 
 # Finish
 Each of the contents was briefly explained. 
+
 For more information, see the more detail link for each item.
